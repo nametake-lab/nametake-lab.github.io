@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["8BC8YAV7XC.com.nametakelab.tobuhi"],
+        "components": [
+          { "/": "/tobuhi/p", "comment": "ピンのリンク（W1）だけをアプリで開く" },
+          { "/": "/tobuhi/p/", "comment": "末尾にスラッシュが付いたとき" }
+        ]
+      }
+    ]
+  }
+}
