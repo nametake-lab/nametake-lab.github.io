@@ -16,8 +16,9 @@
 
   <h2>1. Information the App handles</h2>
   <ul>
-    <li>Settings (lock and wake-up times, and the toll amount)</li>
-    <li>Records for each night (the number and times of extensions, whether the emergency pass was used, and the toll amounts paid)</li>
+    <li>Settings (lock and wake-up times)</li>
+    <li>Records for each night (the number, times, and methods of extensions (waited or watched ads), and whether the emergency pass was used)</li>
+    <li>Progress toward tonight's next extension (when the wait started, and how many ads were watched)</li>
     <li>The apps, categories, and websites chosen to be locked</li>
   </ul>
 
@@ -27,14 +28,28 @@
   <h2>3. Screen Time</h2>
   <p>To lock apps, the App uses Apple's Screen Time framework (Family Controls and related frameworks). Apple keeps the chosen apps on the device in an opaque form, so the App itself cannot tell which apps were chosen or how much they are used. This information never leaves the device.</p>
 
-  <h2>4. In-App Purchases</h2>
-  <p>Toll payments are processed by Apple's App Store. The Developer does not receive payment information such as the Apple ID or payment method.</p>
+  <h2>4. Advertising</h2>
+  <p>To show ads only when the user chooses "Wait with ads" while locked, the App uses Google AdMob, an advertising service provided by Google LLC.</p>
+  <p>The App shows only non-personalized ads, which are not based on the user's interests. The App does not ask for permission to track users across other companies' apps and websites (App Tracking Transparency). <strong>The information in Section 1 (night times, records, and the apps chosen to be locked) is never used for advertising.</strong></p>
+  <p>However, to deliver ads, measure their performance, and prevent fraud, Google AdMob may automatically collect information such as:</p>
+  <ul>
+    <li>Device and app identifiers (not including the advertising identifier)</li>
+    <li>Approximate location estimated from the IP address</li>
+    <li>Interactions with ads, such as views and taps</li>
+    <li>Diagnostic information such as performance and crashes</li>
+  </ul>
+  <p>For how Google handles information, see:</p>
+  <ul>
+    <li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
+    <li><a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use our services</a></li>
+  </ul>
+  <p>The App has no In-App Purchases.</p>
 
   <h2>5. Information the Developer collects</h2>
-  <p>The Developer does not collect information that identifies individual users (such as names, email addresses, or phone numbers). The App has no account registration, advertising, or analytics.</p>
+  <p>The Developer does not collect information that identifies individual users (such as names, email addresses, or phone numbers). The App has no account registration or analytics.</p>
 
   <h2>6. Sharing with third parties</h2>
-  <p>The Developer does not provide users' information to third parties.</p>
+  <p>Except for the advertising service described in Section 4, the Developer does not provide users' information to third parties.</p>
 
   <h2>7. Notifications</h2>
   <p>The App sends reminders, such as one 30 minutes before the lock, as local notifications created on the device. No information is sent to a server for notifications.</p>
@@ -46,6 +61,7 @@
   <p>For questions about this policy, please use the <a href="/nightvow/en/contact/">Contact page</a>.</p>
 
   <footer>Effective: December 8, 2026<br>
+    Updated: December 10, 2026<br>
     &copy; 2026 NametakeLab</footer>
 </main>
 </body>
